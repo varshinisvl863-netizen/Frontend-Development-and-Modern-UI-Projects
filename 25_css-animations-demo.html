@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Animations</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#f4f4f4;
+    gap:30px;
+}
+
+h1{
+    color:#333;
+}
+
+/* Bouncing Ball */
+.ball{
+    width:80px;
+    height:80px;
+    background:#007bff;
+    border-radius:50%;
+    animation:bounce 1s infinite alternate;
+}
+
+@keyframes bounce{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-150px);
+    }
+}
+
+/* Rotating Box */
+.box{
+    width:100px;
+    height:100px;
+    background:#28a745;
+    animation:rotateBox 3s linear infinite;
+}
+
+@keyframes rotateBox{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* Pulsing Button */
+.btn{
+    padding:15px 30px;
+    border:none;
+    background:#dc3545;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.1);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Animation Demo</h1>
+
+<div class="ball"></div>
+
+<div class="box"></div>
+
+<button class="btn">Animated Button</button>
+
+</body>
+</html>

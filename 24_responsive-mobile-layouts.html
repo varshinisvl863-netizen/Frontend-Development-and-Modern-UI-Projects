@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Mobile Layout</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Header */
+.header{
+    background:#007bff;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Navigation */
+.navbar{
+    background:#333;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+.navbar li{
+    padding:15px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Main Content */
+.container{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.content{
+    flex:3;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.sidebar{
+    flex:1;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* Cards */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* Footer */
+.footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+/* Mobile Responsive */
+@media (max-width:768px){
+
+    .navbar ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .container{
+        flex-direction:column;
+    }
+
+    .card-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <h1>Responsive Mobile Layout</h1>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <main class="content">
+        <h2>Main Content</h2>
+        <p>
+            This section contains the primary content of the page.
+            The layout automatically adjusts for mobile, tablet,
+            and desktop screens.
+        </p>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Card 1</h3>
+                <p>Responsive design element.</p>
+            </div>
+
+            <div class="card">
+                <h3>Card 2</h3>
+                <p>Mobile-friendly component.</p>
+            </div>
+
+            <div class="card">
+                <h3>Card 3</h3>
+                <p>Flexible grid layout.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <aside class="sidebar">
+        <h3>Sidebar</h3>
+        <p>
+            Additional information, links, or widgets can be placed here.
+        </p>
+    </aside>
+
+</div>
+
+<footer class="footer">
+    <p>&copy; 2026 Responsive Mobile Layout. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
